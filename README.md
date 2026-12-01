@@ -34,7 +34,9 @@ AI_ML_DataScience
 | - | ![cxaia 🛃📠](https://github.com/miozilla/cxaia) | Customer Experience | CX Agent Studio, Guardrails, Tool, Web Widget, Channel |
 | - | ![bedrockbarag 🛌🪨](https://github.com/miozilla/bedrockbarag) | Enterprise Knowledge Assistant | Bedrock, KB, RAG, Text to Vector, OpenSearch, nova, titan embeddings |
 | - | ![dataiku](https://github.com/miozilla/dataiku) | AI Ml Data Science | Dataiku |
-| - | ![databrickspark 🧱 ⭐](https://github.com/miozilla/databrickspark)  | Retails / Products | Databricks, Apache-spark-cluster, Azure, Hive-metastore, Pyspark |
+| - | ![databricksmlp03-lcm 🧱🚴](https://github.com/miozilla/databricksmlp03-lcm) | Model Development Lifecycle Management | Databricks, MLflow, Unity Catalog, Artifact, MLOps |
+| - | ![databricksmlp04-genie 🧞🧱🏆](https://github.com/miozilla/databricksmlp04-genie) | Genie Code Agent Mode | Databricks, NL Prompt, ML Workflows, MLOps, MLflow Experiments, Champion Model, LLM |
+| - | ![databrickspark 🧱 ⭐](https://github.com/miozilla/databrickspark) | Retails / Products | Databricks, Apache-spark-cluster, Azure, Hive-metastore, Pyspark |
 | - | ![dataprep-alteryx ✳️](https://github.com/miozilla/dataprep-alteryx) | Political & Election | DataPrep, Alteryx, Trifacta, Wrangle, Recipe |
 | - | ![dcpvaml 🚗🔩](https://github.com/miozilla/dcpvaml) | Automotive & Insurance | Vertex AutoML Vision, Damaged Car Parts |
 | - | ![deepracer 🚙](https://github.com/miozilla/deepracer) | AWS DeepRacer | SageMaker, RoboMaker, Kinesis Video Stream, S3, CloudWatch |
