@@ -103,6 +103,7 @@ AI_ML_DataScience
 | - | ![transformer 🤖🧬🤗](https://github.com/miozilla/transformer) | HuggingFace | Transformer, AWS Sagemaker Studio Lab |
 | - | ![treebasedmodel 🌲✈️💃](https://github.com/miozilla/treebasedmodel) | Invistico Airline | Tree-based modeling, Machine Learning, Predictive, Decision Making, GridSearchCV, sklearn | 
 | - | ![vertexgenai ✒️](https://github.com/miozilla/vertexgenai) | Generative Ai Vertex Ai | Vertex-ai, Gen-ai |
+| - | ![vibecodeagycli 🐍⚙️📳](https://github.com/miozilla/vibecodeagycli) | Smart Cloud Application | Vibe Coding, Antigravity CLI, Event Talk App, MCP, Gemini Agent Ready (GEAR) Program, Tools, Models, Natural Language Prompts |
 | - | ![vidintelvision 🩻📺🧠](https://github.com/miozilla/vidintelvision)| Video Intelligence & Cloud Vision | User-Generated AI Content Scanner, API, Pub/Sub, Cloud Run Function, BigQuery, Bucket |
 | - | ![xai 🩻🧠🖼️](https://github.com/miozilla/xai) | Explainable AI | Image Classification Model, Agent Platform, Tensorflow, Keras |
 | - | :-: | :-: | :-: |
