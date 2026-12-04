@@ -27,6 +27,7 @@ AI_ML_DataScience
 | - | ![bracketology 🧺🏀](https://github.com/miozilla/bracketology) | Google Machine Learning Bracketology | BigQuery ML, NCAA Dataset, ML Model, Model Performance |
 | - | ![churnxgb 📉🚀😀](https://github.com/miozilla/churnxgb) | Customer Churn Predictions | BQML, XGBoost Classifier |
 | - | ![classicsml ⛈️🔄📉](https://github.com/miozilla/classicsml) | Classsic Supervised ML | Cost Function, Gradient Descent |
+| - | ![claude101 ☁️📙](https://github.com/miozilla/claude101) | ClaudeCode101 | Claude Code, AI Coding Agent, Agentic Loop, Explore, Plan Code, Commit |
 | - | ![conmatrix 🔢👽🏁](https://github.com/miozilla/conmatrix) | Confusion Matrix | Data Imbalance, Evaluation, Weights & Biases | 
 | - | ![conva_fb ✈️📝🗼](https://github.com/miozilla/conva_fb) | Flight Booker | Conversational Agent Flow, Dialog Flow | 
 | - | ![ct3p 🍃🐑](https://github.com/miozilla/ct3p) | AI Global Consulting Service | Amazon Comprehend, Textract, Translate, Transcribe, Polly, SageMaker AI, S3 |
